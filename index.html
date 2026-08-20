@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Arkham MUN — Where diplomacy meets the dark knight. An elite Model United Nations conference featuring 7 dynamic committees. Register now for the premier MUN experience.">
+  <meta name="keywords"
+    content="Arkham MUN, Model United Nations, MUN Conference, Debate, Diplomacy, UNODC, UNGA, UNHRC">
+  <title>Arkham MUN — Where Diplomacy Meets The Dark Knight</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+
+  <!-- Loading Screen -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <img src="assets/logo.jpg" alt="Arkham MUN" class="loader-logo">
+      <p class="loader-text">Entering Arkham</p>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Floating Navbar -->
+  <nav class="navbar" id="navbar">
+    <a href="#hero"><img src="assets/logo.jpg" alt="Arkham MUN Logo" class="nav-logo"></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="nav-links" id="navLinks">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#committees" class="nav-link">Committees</a>
+      <a href="#timeline" class="nav-link">Timeline</a>
+      <a href="#pricing" class="nav-link">Pricing</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#register" class="nav-cta">Register</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <!-- Atmospheric Elements -->
+    <div class="hero-cityscape"></div>
+    <div class="fog-layer fog-1"></div>
+    <div class="fog-layer fog-2"></div>
+    <div class="particles-container" id="particles"></div>
+    <span class="bg-text">ARKHAM</span>
+
+    <div class="hero-content">
+      <div class="hero-logo-wrapper">
+        <div class="hero-logo-spotlight"></div>
+        <img src="assets/logo.jpg" alt="Arkham MUN Logo" class="hero-logo">
+      </div>
+      
+      <p class="hero-subtitle">Season I</p>
+      <h1 class="hero-title">ARKHAM MUN</h1>
+      <p class="hero-tagline">"Where diplomacy rises from the shadows."</p>
+      
+      <div class="hero-meta">
+        <span>SEASON I</span>
+        <span class="dot"></span>
+        <span>2026</span>
+        <span class="dot"></span>
+        <span>300+ DELEGATES</span>
+        <span class="dot"></span>
+        <span>7 COMMITTEES</span>
+      </div>
+
+      <div class="countdown" id="countdown">
+        <div class="cd-item"><span id="cd-days">00</span><p>Days</p></div>
+        <div class="cd-item"><span id="cd-hours">00</span><p>Hours</p></div>
+        <div class="cd-item"><span id="cd-mins">00</span><p>Mins</p></div>
+        <div class="cd-item"><span id="cd-secs">00</span><p>Secs</p></div>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="#register" class="btn-primary">Register Now &#10140;</a>
+        <a href="#committees" class="btn-secondary">Explore Committees</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section class="about" id="about">
+    <div class="about-grid">
+      <div class="about-image reveal-left">
+        <img src="assets/poster.jpg" alt="Arkham MUN Poster">
+      </div>
+      <div class="reveal-right">
+        <span class="section-label">About Us</span>
+        <h2 class="section-title">The City Needs Diplomats</h2>
+        <p class="section-desc">
+          Arkham MUN is not just another conference — it's a crucible where
+          the brightest minds forge solutions to the world's most pressing crises.
+          Born from the shadows, our conference brings together passionate delegates
+          who dare to challenge the status quo and reshape global discourse.
+        </p>
+        <p class="section-desc" style="margin-top: 16px;">
+          With 7 meticulously curated committees spanning international law,
+          human rights, crime prevention, and even the unpredictable chaos of
+          the Indian Premier League, Arkham MUN promises an experience that is
+          as intense as it is unforgettable.
+        </p>
+        <div class="about-stats">
+          <div class="stat-card">
+            <span class="stat-number counter" data-target="7">0</span>
+            <span class="stat-label">Committees</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number counter" data-target="300" data-suffix="+">0</span>
+            <span class="stat-label">Delegates</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number counter" data-target="3">0</span>
+            <span class="stat-label">Days</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== COMMITTEES ========== -->
+  <section class="committees" id="committees">
+    <div class="committees-header">
+      <span class="section-label" style="justify-content: center;">Committees</span>
+      <h2 class="section-title">Choose Your Arena</h2>
+      <p class="section-desc">
+        Seven committees. Seven worlds of debate. Each one designed to challenge your
+        intellect, sharpen your diplomacy, and push you beyond limits.
+      </p>
+    </div>
+
+    <div class="committees-grid stagger-children">
+
+      <!-- UNODC -->
+      <div class="committee-card-wrapper">
+        <div class="committee-card">
+          <div class="committee-icon">🕵️</div>
+          <h3 class="committee-name">UNODC</h3>
+          <p class="committee-full">United Nations Office on Drugs & Crime</p>
+          <p class="committee-desc">
+            Navigate the dark underbelly of international crime — from narcotics trafficking
+            to cybercrime syndicates. Forge treaties that protect the innocent.
+          </p>
+          <div class="committee-agenda">
+            <span>Agenda</span>
+            <p>Combating transnational organized crime in the digital age</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- AIPPM -->
+      <div class="committee-card-wrapper">
+        <div class="committee-card">
+          <div class="committee-icon">🏛️</div>
+          <h3 class="committee-name">AIPPM</h3>
+          <p class="committee-full">All India Political Parties Meet</p>
+          <p class="committee-desc">
+            Step into Indian politics. Represent real parties, negotiate coalitions,
+            and battle for legislative supremacy in this parliamentary simulation.
+          </p>
+          <div class="committee-agenda">
+            <span>Agenda</span>
+            <p>Deliberation on uniform civil code and its implications on federalism</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- IP -->
+      <div class="committee-card-wrapper">
+        <div class="committee-card">
+          <div class="committee-icon">📰</div>
+          <h3 class="committee-name">IP</h3>
+          <p class="committee-full">International Press</p>
+          <p class="committee-desc">
+            The pen is mightier than the sword. Report on proceedings, conduct
+            interviews, and publish real-time conference coverage.
+          </p>
+          <div class="committee-agenda">
+            <span>Agenda</span>
+            <p>Live press coverage across all committees</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNCSW -->
+      <div class="committee-card-wrapper">
+        <div class="committee-card">
+          <div class="committee-icon">⚖️</div>
+          <h3 class="committee-name">UNCSW</h3>
+          <p class="committee-full">UN Commission on the Status of Women</p>
+          <p class="committee-desc">
+            Champion gender equality on the world stage. Address systemic barriers
+            and violence against women through decisive legislation.
+          </p>
+          <div class="committee-agenda">
+            <span>Agenda</span>
+            <p>Gender-based violence and women's economic empowerment in conflict zones</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNGA -->
+      <div class="committee-card-wrapper">
+        <div class="committee-card">
+          <div class="committee-icon">🌐</div>
+          <h3 class="committee-name">UNGA</h3>
+          <p class="committee-full">United Nations General Assembly</p>
+          <p class="committee-desc">
+            The grand stage of global diplomacy. Demands visionary leadership and
+            masterful negotiation on the world's most contentious issues.
+          </p>
+          <div class="committee-agenda">
+            <span>Agenda</span>
+            <p>Reforming the UN Security Council for contemporary geopolitics</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNHRC -->
+      <div class="committee-card-wrapper">
+        <div class="committee-card">
+          <div class="committee-icon">🛡️</div>
+          <h3 class="committee-name">UNHRC</h3>
+          <p class="committee-full">United Nations Human Rights Council</p>
+          <p class="committee-desc">
+            Stand as the guardian of human dignity. Investigate violations and hold
+            nations accountable for fundamental rights.
+          </p>
+          <div class="committee-agenda">
+            <span>Agenda</span>
+            <p>The right to digital privacy and state surveillance in the 21st century</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- IPL -->
+      <div class="committee-card-wrapper">
+        <div class="committee-card">
+          <div class="committee-icon">🏏</div>
+          <h3 class="committee-name">IPL</h3>
+          <p class="committee-full">Indian Premier League — Mega Auction</p>
+          <p class="committee-desc">
+            Strategy meets sport. Take on the role of franchise owners, bid for players,
+            and build your dream squad in cricket's biggest league.
+          </p>
+          <div class="committee-agenda">
+            <span>Agenda</span>
+            <p>IPL Mega Auction 2026 — Build your dream squad</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ========== TIMELINE ========== -->
+  <section class="timeline-section" id="timeline">
+    <div class="timeline-header">
+      <span class="section-label" style="justify-content: center;">Timeline</span>
+      <h2 class="section-title">Mark Your Calendar</h2>
+      <p class="section-desc" style="margin: 0 auto;">
+        Key dates and deadlines you need to know to stay ahead of the game.
+      </p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Phase I</span>
+          <h4 class="timeline-title">Registration Opens</h4>
+          <p class="timeline-desc">Secure your spot at ₹2,000. Limited seats available — first come, first served.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Phase II</span>
+          <h4 class="timeline-title">Country Matrix Release</h4>
+          <p class="timeline-desc">Country allocations and portfolio assignments will be announced. Prepare your
+            research.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Phase III</span>
+          <h4 class="timeline-title">Background Guides Released</h4>
+          <p class="timeline-desc">Comprehensive study guides prepared by our expert Executive Board will be shared.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <span class="timeline-date">Phase IV</span>
+          <h4 class="timeline-title">Conference Day</h4>
+          <p class="timeline-desc">The moment of truth. Three days of intense debate, diplomacy, and unforgettable
+            memories.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING (Single Plan) ========== -->
+  <section class="pricing" id="pricing">
+    <span class="section-label" style="justify-content: center;">Pricing</span>
+    <h2 class="section-title">Invest in Excellence</h2>
+    <p class="section-desc" style="margin: 0 auto;">
+      One premium experience. Everything included.
+    </p>
+
+    <div class="pricing-cards">
+      <div class="pricing-card-wrapper reveal-scale">
+        <div class="pricing-card">
+          <div class="pricing-badge">Delegate Pass</div>
+          <p class="pricing-tier">All Inclusive</p>
+          <p class="pricing-amount"><span>₹</span>2,000<span>/-</span></p>
+          <p class="pricing-desc">Everything you need for the full Arkham MUN experience</p>
+          <ul class="pricing-features">
+            <li>Access to all committee sessions</li>
+            <li>Exclusive conference kit & merchandise</li>
+            <li>Meals & refreshments included</li>
+            <li>Certificate of participation</li>
+            <li>Awards & recognition ceremony</li>
+            <li>Priority country allocation</li>
+            <li>Background guides & study material</li>
+          </ul>
+          <a href="#register" class="btn-primary" style="width: 100%; justify-content: center;">Register Now
+            &#10140;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== REGISTRATION ========== -->
+  <section class="registration" id="register">
+    <div class="reg-container">
+      <div style="text-align: center;">
+        <span class="section-label" style="justify-content: center;">Register</span>
+        <h2 class="section-title">Claim Your Seat</h2>
+        <p class="section-desc" style="margin: 0 auto;">
+          Join the ranks of Arkham's finest diplomats. Fill in your details below
+          and secure your place at the most anticipated MUN of the year.
+        </p>
+      </div>
+
+      <form class="reg-form" id="regForm" action="https://formspree.io/f/xnnqeqwl" method="POST">
+        <div id="formFields">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="regName">Full Name</label>
+              <input type="text" id="regName" name="name" placeholder="Enter your full name" required>
+            </div>
+            <div class="form-group">
+              <label for="regEmail">Email Address</label>
+              <input type="email" id="regEmail" name="email" placeholder="your@email.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="regPhone">Phone Number</label>
+              <input type="tel" id="regPhone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+            </div>
+            <div class="form-group">
+              <label for="regSchool">School / Institution</label>
+              <input type="text" id="regSchool" name="school" placeholder="Your school name" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="regGrade">Grade / Year</label>
+              <input type="text" id="regGrade" name="grade" placeholder="e.g., Grade 11">
+            </div>
+            <div class="form-group">
+              <label for="regCommittee">Preferred Committee</label>
+              <select id="regCommittee" name="committee" required>
+                <option value="" disabled selected>Select a committee</option>
+                <option value="UNODC">UNODC — UN Office on Drugs & Crime</option>
+                <option value="AIPPM">AIPPM — All India Political Parties Meet</option>
+                <option value="IP">IP — International Press</option>
+                <option value="UNCSW">UNCSW — UN Commission on Status of Women</option>
+                <option value="UNGA">UNGA — UN General Assembly</option>
+                <option value="UNHRC">UNHRC — UN Human Rights Council</option>
+                <option value="IPL">IPL — Indian Premier League Auction</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="regExperience">MUN Experience</label>
+            <select id="regExperience" name="experience">
+              <option value="" disabled selected>Select your experience level</option>
+              <option value="Beginner">Beginner — First MUN</option>
+              <option value="Intermediate">Intermediate — 1-3 MUNs</option>
+              <option value="Advanced">Advanced — 4+ MUNs</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="regCountry">Country Preference (Optional)</label>
+            <input type="text" id="regCountry" name="country_preference"
+              placeholder="e.g., United Kingdom, India, France">
+          </div>
+          <div class="form-group">
+            <label for="regMessage">Anything else you'd like us to know?</label>
+            <textarea id="regMessage" name="message" placeholder="Special requirements, dietary needs, etc."></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="regSubmit">Submit Registration &#10140;</button>
+        </div>
+        <div class="form-success" id="formSuccess">
+          <h3>✦ Registration Received ✦</h3>
+          <p>Welcome to Arkham MUN! We'll be in touch with further details soon. Check your email for confirmation.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="contact" id="contact">
+    <div style="text-align: center; margin-bottom: 20px;">
+      <span class="section-label" style="justify-content: center;">Contact</span>
+      <h2 class="section-title">Get In Touch</h2>
+      <p class="section-desc" style="margin: 0 auto;">
+        Have questions? Need assistance? Our Secretariat is always ready to help.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div>
+        <div class="contact-info-card reveal">
+          <div class="contact-icon">📧</div>
+          <div>
+            <h4>Email Us</h4>
+            <p><a href="mailto:arkhammun@gmail.com">arkhammun@gmail.com</a></p>
+          </div>
+        </div>
+        <div class="contact-info-card reveal">
+          <div class="contact-icon">📞</div>
+          <div>
+            <h4>Call / WhatsApp</h4>
+            <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+            <p><a href="tel:+919876543211">+91 98765 43211</a></p>
+          </div>
+        </div>
+        <div class="contact-info-card reveal">
+          <div class="contact-icon">📍</div>
+          <div>
+            <h4>Location</h4>
+            <p>Arkham City, India</p>
+          </div>
+        </div>
+        <div class="contact-info-card reveal">
+          <div class="contact-icon">📱</div>
+          <div>
+            <h4>Follow Us</h4>
+            <p><a href="#">@arkhammun</a> on Instagram</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <form action="https://formspree.io/f/xnnqeqwl" method="POST" id="contactForm">
+          <input type="hidden" name="_subject" value="Arkham MUN — Contact Inquiry">
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input type="text" id="contactName" name="name" placeholder="Full name" required>
+          </div>
+          <div class="form-group">
+            <label for="contactEmail">Email Address</label>
+            <input type="email" id="contactEmail" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Subject</label>
+            <input type="text" id="contactSubject" name="subject" placeholder="What's this about?">
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage" name="message" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">Send Message &#10140;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="assets/logo.jpg" alt="Arkham MUN">
+          <span>ARKHAM MUN</span>
+        </div>
+        <p>
+          Where diplomacy rises from the shadows. The premier Model United Nations
+          conference that dares to be different.
+        </p>
+        <div class="footer-social">
+          <a href="#" class="social-icon" aria-label="Instagram">📷</a>
+          <a href="#" class="social-icon" aria-label="Email">✉️</a>
+          <a href="#" class="social-icon" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div>
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#committees">Committees</a></li>
+          <li><a href="#timeline">Timeline</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">Committees</h4>
+        <ul class="footer-links">
+          <li><a href="#committees">UNODC</a></li>
+          <li><a href="#committees">AIPPM</a></li>
+          <li><a href="#committees">UNGA</a></li>
+          <li><a href="#committees">UNHRC</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="footer-heading">More</h4>
+        <ul class="footer-links">
+          <li><a href="#register">Register</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="#committees">IP</a></li>
+          <li><a href="#committees">IPL</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <a href="#hero">Arkham MUN</a>. All rights reserved.</p>
+      <p>Designed with 🦇 by Arkham Secretariat</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
